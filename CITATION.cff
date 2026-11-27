@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use these datasets or the pre-flight checker, please cite this repository."
+title: "Backlink Pre-Flight Crawlability Audit & CIS Payout Registry (2026)"
+version: "1.0.0"
+date-released: "2026-11-27"
+authors:
+  - name: "LifePosition Editorial"
+    website: "https://lifeposition.ru/o-proekte.html"
+repository-code: "https://github.com/lakizz/lifeposition-backlink-audit-2026"
+url: "https://lifeposition.ru/seo/9625-indexatori-backlinkov.html"
+license: "CC-BY-4.0"
+keywords:
+  - "technical-seo"
+  - "rfc-9309"
+  - "robots-txt"
+  - "backlink-indexing"
+  - "crawlability-dataset"
