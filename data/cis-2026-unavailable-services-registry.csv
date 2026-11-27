@@ -1,0 +1,18 @@
+service_name,category,status_2026_11,ru_cis_payout_impact,reason,verified_date,source_url
+QIWI,Payment System,closed,unavailable,License revoked; removed from active payout tables,2026-11-27,https://lifeposition.ru/o-proekte.html
+Moe Mnenie (moemnenie.ru),Online Surveys,maintenance_closed,unavailable,Redirect/maintenance stub; removed from active recommendations,2026-11-27,https://lifeposition.ru/vyplaty-2026.html
+Vak-SMS,SMS Activation,blacklisted,unreliable,Excluded from recommendations due to broken/unreliable offer status,2026-11-27,https://lifeposition.ru/o-proekte.html
+LinkBox,SEO Indexing / Link Monitoring,blacklisted,unavailable,Excluded from active 2026 recommendations,2026-11-27,https://lifeposition.ru/o-proekte.html
+ZPush,Push Ad Network,closed,unavailable,Network closed / inaccessible,2026-11-27,https://lifeposition.ru/o-proekte.html
+BroPush,Push Ad Network,closed,unavailable,Network closed / inaccessible,2026-11-27,https://lifeposition.ru/o-proekte.html
+MegaPush,Push Ad Network,closed,unavailable,Network closed / inaccessible,2026-11-27,https://lifeposition.ru/o-proekte.html
+MajorPush,Push Ad Network,closed,unavailable,Network closed / inaccessible,2026-11-27,https://lifeposition.ru/o-proekte.html
+ClickStar,Push Ad Network,closed,unavailable,Network closed / inaccessible,2026-11-27,https://lifeposition.ru/o-proekte.html
+Bitget,Crypto Exchange,restricted_ru,unavailable,Exited Russian market in October 2026,2026-11-27,https://lifeposition.ru/o-proekte.html
+MEXC,Crypto Exchange,restricted_ru,unavailable,Exited Russian market in October 2026,2026-11-27,https://lifeposition.ru/o-proekte.html
+Semrush (Impact),SEO SaaS Affiliate,restricted_ru,unavailable,Payouts/affiliate access blocked for Russian residents,2026-11-27,https://lifeposition.ru/o-proekte.html
+PartnerStack,SaaS Affiliate Network,restricted_ru,unavailable,Payouts/affiliate access blocked for Russian residents,2026-11-27,https://lifeposition.ru/o-proekte.html
+Serpstat,SEO SaaS Affiliate,restricted_ru,unavailable,Unavailable for Russian payout rails,2026-11-27,https://lifeposition.ru/o-proekte.html
+Sitechecker,SEO SaaS Affiliate,restricted_ru,unavailable,Unavailable for Russian payout rails,2026-11-27,https://lifeposition.ru/o-proekte.html
+PQ.Hosting,Hosting Affiliate,blacklisted,unavailable,Excluded from white-contour recommendations,2026-11-27,https://lifeposition.ru/o-proekte.html
+PST.NET,Virtual Cards,blacklisted,unavailable,Excluded from white-contour recommendations,2026-11-27,https://lifeposition.ru/o-proekte.html
