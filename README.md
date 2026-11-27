@@ -1,5 +1,7 @@
 # Backlink Pre-Flight Crawlability Audit & CIS Payout Registry (2026)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24589015.svg)](https://doi.org/10.5281/zenodo.24589015)
+
 Open technical SEO datasets and a zero-dependency Python CLI tool maintained by **LifePosition Editorial** ([methodology & editorial disclosure](https://lifeposition.ru/o-proekte.html)).
 
 ## Motivation
