@@ -1,0 +1,49 @@
+{
+  "dataset_id": "lifeposition-backlink-preflight-taxonomy-2026",
+  "version": "1.0.0",
+  "published_date": "2026-11-27",
+  "author": "LifePosition Editorial",
+  "source_methodology_url": "https://lifeposition.ru/o-proekte.html",
+  "reference_guide_url": "https://lifeposition.ru/seo/9625-indexatori-backlinkov.html",
+  "standards": [
+    "https://www.rfc-editor.org/rfc/rfc9309.html",
+    "https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag"
+  ],
+  "failure_classes": [
+    {
+      "class_id": "CLASS_A_ROBOTS_DISALLOW",
+      "label": "Crawl-Blocked Path (RFC 9309)",
+      "indexable_by_third_party_indexer": false,
+      "detection_rule": "Longest-match RFC 9309 evaluation of host robots.txt for Googlebot or * matches Disallow (including * wildcards and $ end anchors).",
+      "remediation": "Exclude URL before paid indexing; switch to hosts with open crawl paths."
+    },
+    {
+      "class_id": "CLASS_B_NOINDEX_DIRECTIVE",
+      "label": "Indexing-Blocked Response (Meta / X-Robots-Tag)",
+      "indexable_by_third_party_indexer": false,
+      "detection_rule": "HTML meta robots/googlebot or any X-Robots-Tag HTTP response header contains noindex or none targeting Googlebot or global scope (excluding snippet-only directives like max-image-preview:none).",
+      "remediation": "Do not submit to indexing services; remove host from indexable Tier-1 roster."
+    },
+    {
+      "class_id": "CLASS_C_NON_TRANSFERABLE_LINK",
+      "label": "Non-Transferable Link or Foreign Canonical",
+      "indexable_by_third_party_indexer": false,
+      "detection_rule": "Target URL rendered only as plaintext without HTML <a href>, stripped by host sanitizer, behind login 302 redirect, or page rel=canonical points to another URL.",
+      "remediation": "Exclude plaintext pastes and broken redirects from paid indexing batches; require verified HTML anchor."
+    },
+    {
+      "class_id": "CLASS_D_QUALITY_OR_DUPLICATE",
+      "label": "Crawled - Currently Not Indexed (Thin / Duplicate / Spam)",
+      "indexable_by_third_party_indexer": false,
+      "detection_rule": "Technically compliant HTTP 200 page rejected by search serving index due to cross-domain duplicate copy, boilerplate text, or domain-level spam filtering.",
+      "remediation": "Replace boilerplate/duplicate copy with unique topical text and natural co-citation rather than repeating indexing pings."
+    },
+    {
+      "class_id": "CLASS_E_DISCOVERY_LAG",
+      "label": "Pure Discovery Lag (Orphan / Deep Page)",
+      "indexable_by_third_party_indexer": true,
+      "detection_rule": "HTTP 200, verified HTML <a href>, indexable meta/headers, RFC 9309 allowed, unique content, still absent from Google index after 7-10 days organic grace period.",
+      "remediation": "Eligible for targeted Tier-2 HTML signals or pay-per-result indexing after 7-10 day grace period."
+    }
+  ]
+}
